@@ -44,7 +44,7 @@
 
 #### Defined in
 
-[Sandboxie.ts:18](https://github.com/vladislav-puzyrev/sandboxie-js/blob/7c6cd8f/src/Sandboxie.ts#L18)
+[Sandboxie.ts:18](https://github.com/vladislav-puzyrev/sandboxie-js/blob/1c00bd6/src/Sandboxie.ts#L18)
 
 ## Properties
 
@@ -54,7 +54,7 @@
 
 #### Defined in
 
-[Sandboxie.ts:11](https://github.com/vladislav-puzyrev/sandboxie-js/blob/7c6cd8f/src/Sandboxie.ts#L11)
+[Sandboxie.ts:11](https://github.com/vladislav-puzyrev/sandboxie-js/blob/1c00bd6/src/Sandboxie.ts#L11)
 
 ___
 
@@ -64,7 +64,7 @@ ___
 
 #### Defined in
 
-[Sandboxie.ts:13](https://github.com/vladislav-puzyrev/sandboxie-js/blob/7c6cd8f/src/Sandboxie.ts#L13)
+[Sandboxie.ts:13](https://github.com/vladislav-puzyrev/sandboxie-js/blob/1c00bd6/src/Sandboxie.ts#L13)
 
 ___
 
@@ -74,7 +74,7 @@ ___
 
 #### Defined in
 
-[Sandboxie.ts:15](https://github.com/vladislav-puzyrev/sandboxie-js/blob/7c6cd8f/src/Sandboxie.ts#L15)
+[Sandboxie.ts:15](https://github.com/vladislav-puzyrev/sandboxie-js/blob/1c00bd6/src/Sandboxie.ts#L15)
 
 ___
 
@@ -84,7 +84,7 @@ ___
 
 #### Defined in
 
-[Sandboxie.ts:16](https://github.com/vladislav-puzyrev/sandboxie-js/blob/7c6cd8f/src/Sandboxie.ts#L16)
+[Sandboxie.ts:16](https://github.com/vladislav-puzyrev/sandboxie-js/blob/1c00bd6/src/Sandboxie.ts#L16)
 
 ___
 
@@ -94,7 +94,7 @@ ___
 
 #### Defined in
 
-[Sandboxie.ts:14](https://github.com/vladislav-puzyrev/sandboxie-js/blob/7c6cd8f/src/Sandboxie.ts#L14)
+[Sandboxie.ts:14](https://github.com/vladislav-puzyrev/sandboxie-js/blob/1c00bd6/src/Sandboxie.ts#L14)
 
 ___
 
@@ -104,7 +104,7 @@ ___
 
 #### Defined in
 
-[Sandboxie.ts:10](https://github.com/vladislav-puzyrev/sandboxie-js/blob/7c6cd8f/src/Sandboxie.ts#L10)
+[Sandboxie.ts:10](https://github.com/vladislav-puzyrev/sandboxie-js/blob/1c00bd6/src/Sandboxie.ts#L10)
 
 ___
 
@@ -114,7 +114,7 @@ ___
 
 #### Defined in
 
-[Sandboxie.ts:12](https://github.com/vladislav-puzyrev/sandboxie-js/blob/7c6cd8f/src/Sandboxie.ts#L12)
+[Sandboxie.ts:12](https://github.com/vladislav-puzyrev/sandboxie-js/blob/1c00bd6/src/Sandboxie.ts#L12)
 
 ## Methods
 
@@ -135,7 +135,7 @@ ___
 
 #### Defined in
 
-[Sandboxie.ts:28](https://github.com/vladislav-puzyrev/sandboxie-js/blob/7c6cd8f/src/Sandboxie.ts#L28)
+[Sandboxie.ts:28](https://github.com/vladislav-puzyrev/sandboxie-js/blob/1c00bd6/src/Sandboxie.ts#L28)
 
 ___
 
@@ -155,7 +155,7 @@ ___
 
 #### Defined in
 
-[Sandboxie.ts:42](https://github.com/vladislav-puzyrev/sandboxie-js/blob/7c6cd8f/src/Sandboxie.ts#L42)
+[Sandboxie.ts:42](https://github.com/vladislav-puzyrev/sandboxie-js/blob/1c00bd6/src/Sandboxie.ts#L42)
 
 ___
 
@@ -175,7 +175,7 @@ ___
 
 #### Defined in
 
-[Sandboxie.ts:165](https://github.com/vladislav-puzyrev/sandboxie-js/blob/7c6cd8f/src/Sandboxie.ts#L165)
+[Sandboxie.ts:165](https://github.com/vladislav-puzyrev/sandboxie-js/blob/1c00bd6/src/Sandboxie.ts#L165)
 
 ___
 
@@ -189,7 +189,7 @@ ___
 
 #### Defined in
 
-[Sandboxie.ts:173](https://github.com/vladislav-puzyrev/sandboxie-js/blob/7c6cd8f/src/Sandboxie.ts#L173)
+[Sandboxie.ts:173](https://github.com/vladislav-puzyrev/sandboxie-js/blob/1c00bd6/src/Sandboxie.ts#L173)
 
 ___
 
@@ -210,7 +210,7 @@ ___
 
 #### Defined in
 
-[Sandboxie.ts:60](https://github.com/vladislav-puzyrev/sandboxie-js/blob/7c6cd8f/src/Sandboxie.ts#L60)
+[Sandboxie.ts:60](https://github.com/vladislav-puzyrev/sandboxie-js/blob/1c00bd6/src/Sandboxie.ts#L60)
 
 ___
 
@@ -230,7 +230,7 @@ ___
 
 #### Defined in
 
-[Sandboxie.ts:81](https://github.com/vladislav-puzyrev/sandboxie-js/blob/7c6cd8f/src/Sandboxie.ts#L81)
+[Sandboxie.ts:81](https://github.com/vladislav-puzyrev/sandboxie-js/blob/1c00bd6/src/Sandboxie.ts#L81)
 
 ___
 
@@ -244,7 +244,7 @@ ___
 
 #### Defined in
 
-[Sandboxie.ts:127](https://github.com/vladislav-puzyrev/sandboxie-js/blob/7c6cd8f/src/Sandboxie.ts#L127)
+[Sandboxie.ts:127](https://github.com/vladislav-puzyrev/sandboxie-js/blob/1c00bd6/src/Sandboxie.ts#L127)
 
 ___
 
@@ -265,7 +265,7 @@ ___
 
 #### Defined in
 
-[Sandboxie.ts:108](https://github.com/vladislav-puzyrev/sandboxie-js/blob/7c6cd8f/src/Sandboxie.ts#L108)
+[Sandboxie.ts:108](https://github.com/vladislav-puzyrev/sandboxie-js/blob/1c00bd6/src/Sandboxie.ts#L108)
 
 ___
 
@@ -285,7 +285,7 @@ ___
 
 #### Defined in
 
-[Sandboxie.ts:112](https://github.com/vladislav-puzyrev/sandboxie-js/blob/7c6cd8f/src/Sandboxie.ts#L112)
+[Sandboxie.ts:112](https://github.com/vladislav-puzyrev/sandboxie-js/blob/1c00bd6/src/Sandboxie.ts#L112)
 
 ___
 
@@ -305,7 +305,7 @@ ___
 
 #### Defined in
 
-[Sandboxie.ts:117](https://github.com/vladislav-puzyrev/sandboxie-js/blob/7c6cd8f/src/Sandboxie.ts#L117)
+[Sandboxie.ts:117](https://github.com/vladislav-puzyrev/sandboxie-js/blob/1c00bd6/src/Sandboxie.ts#L117)
 
 ___
 
@@ -319,4 +319,4 @@ ___
 
 #### Defined in
 
-[Sandboxie.ts:122](https://github.com/vladislav-puzyrev/sandboxie-js/blob/7c6cd8f/src/Sandboxie.ts#L122)
+[Sandboxie.ts:122](https://github.com/vladislav-puzyrev/sandboxie-js/blob/1c00bd6/src/Sandboxie.ts#L122)
