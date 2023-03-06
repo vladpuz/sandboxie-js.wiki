@@ -14,4 +14,4 @@
 
 #### Defined in
 
-[types/RemoveOptions.ts:2](https://github.com/vladislav-puzyrev/sandboxie-js/blob/30c664b/src/types/RemoveOptions.ts#L2)
+[types/RemoveOptions.ts:2](https://github.com/vladislav-puzyrev/sandboxie-js/blob/6b719e1/src/types/RemoveOptions.ts#L2)

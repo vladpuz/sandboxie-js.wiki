@@ -15,7 +15,7 @@
 
 #### Defined in
 
-[types/Start.ts:2](https://github.com/vladislav-puzyrev/sandboxie-js/blob/30c664b/src/types/Start.ts#L2)
+[types/Start.ts:2](https://github.com/vladislav-puzyrev/sandboxie-js/blob/6b719e1/src/types/Start.ts#L2)
 
 ___
 
@@ -25,4 +25,4 @@ ___
 
 #### Defined in
 
-[types/Start.ts:3](https://github.com/vladislav-puzyrev/sandboxie-js/blob/30c664b/src/types/Start.ts#L3)
+[types/Start.ts:3](https://github.com/vladislav-puzyrev/sandboxie-js/blob/6b719e1/src/types/Start.ts#L3)
